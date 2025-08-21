@@ -1,0 +1,13 @@
+@use "./variables.scss" as *;
+@use "./swiper.scss" as *;
+
+body {
+  background-color: $clr-main-bg;
+}
+
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("/assets/fonts/Bebas_Neue/BebasNeue-Regular.ttf");
+  font-weight: normal;
+  font-style: normal;
+}
